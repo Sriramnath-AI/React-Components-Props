@@ -1,20 +1,21 @@
 
-import { useState } from "react";
+import Card from './Card.jsx'
 
 function App() {
-  const [count, setCount] = useState(0);
-
   return (
-    <div style={{ textAlign: "center", marginTop: "50px" }}>
-      <h1>React Counter App</h1>
-      <h2>{count}</h2>
+    <div className="app-container">
+      <header>
+        <h1>React Day 8 Project</h1>
+      </header>
 
-      <button onClick={() => setCount(count + 1)}>+</button>
-      <button onClick={() => setCount(count - 1)} style={{ marginLeft: "10px" }}>
-        -
-      </button>
+      <main>
+        <Card
+          title="Welcome"
+          description="This is a simple reusable Card component. Pass a title and description via props."
+        />
+      </main>
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
